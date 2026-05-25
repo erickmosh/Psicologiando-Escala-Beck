@@ -1,0 +1,110 @@
+/* styles.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Asegura que los elementos respeten el padding y bordes */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3e5f5; /* Fondo claro con tonos de morado */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center; /* Centra horizontalmente */
+  align-items: center; /* Centra verticalmente */
+  height: auto;
+  overflow-y: auto; /* Permite desplazarse si el contenido excede la altura de la página */
+}
+
+.container {
+  flex: 1; /* Expande el contenedor para ocupar todo el espacio disponible */
+  background: #ffffff; /* Fondo blanco para el contenedor */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%; /* Ocupa el 90% del ancho disponible */
+  max-width: 800px; /* Límite máximo de ancho para pantallas grandes */
+  margin: 20px auto; /* Centra el contenedor y agrega margen superior e inferior */
+  overflow-y: auto; /* Permite desplazarse dentro del contenedor si es necesario */
+  max-height: auto; /* Limita la altura máxima del contenedor */
+  box-sizing: border-box; /* Asegura que el padding no afecte el ancho total */
+  text-align: center; /* Centra todo el texto dentro del contenedor por defecto */
+}
+
+.banner {
+  width: 100%; /* El banner ocupa todo el ancho del contenedor */
+  border-radius: 10px 10px 0 0; /* Bordes redondeados en la parte superior */
+  margin-bottom: 20px; /* Espacio entre el banner y el contenido */
+}
+
+h1 {
+  color: #0a3804; /* Título en tono morado oscuro */
+  margin-bottom: 10px;
+}
+
+p {
+  color: #074218; /* Texto en tono morado medio */
+  margin-bottom: 20px;
+}
+
+.question {
+  margin-bottom: 20px;
+  text-align: left; /* Alinea las preguntas a la izquierda */
+}
+
+.question h3 {
+  color: #052c14; /* Encabezados de preguntas en tono morado oscuro */
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  margin: 5px 0;
+  color: #07461c; /* Texto de opciones en tono morado profundo */
+  text-align: left; /* Alinea las respuestas a la izquierda */
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #fafafa; /* Borde en tono morado claro */
+  border-radius: 5px;
+  font-size: 16px;
+  background-color: #034d22; /* Fondo claro con tonos de verdes */
+  color: #063d12; /* Texto en tono morado oscuro */
+  text-align: center; /* Centra el texto dentro del campo de entrada */
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background-color: #065010; /* Botón en tono morado medio */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+  margin-left: auto; /* Centra el botón horizontalmente */
+  margin-right: auto; /* Centra el botón horizontalmente */
+}
+
+button:hover {
+  background-color: #0d3106; /* Cambio de color al pasar el ratón */
+}
+
+/* Estilos para el Pie de Página */
+footer {
+  width: 100%; /* Ocupa todo el ancho de la página */
+  background-color: #08270279; /* Fondo morado oscuro */
+  color: white; /* Texto blanco */
+  text-align: center; /* Centra el texto */
+  padding: 10px 0; /* Espaciado interno */
+  position: relative; /* Posición estática */
+  bottom: 0; /* Asegura que esté en la parte inferior */
+  margin-top: 20px; /* Espacio entre el contenedor y el footer */
+  font-size: 14px; /* Tamaño de fuente pequeño */
+}
